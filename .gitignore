@@ -1,0 +1,14 @@
+# Build artifacts
+/server
+*.o
+*.exe
+/tests/test_io
+/build/
+
+# Local settings and temporary files
+/.vscode/
+/tmp/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
